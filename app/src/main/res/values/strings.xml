@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">RiskPedia</string>
+    <string name="brand_domain">getriskpedia.com</string>
+    <string name="splash_loading">Φόρτωση RiskPedia…</string>
+
+    <!-- Theme names -->
+    <string name="theme_aegean">Αιγαίο</string>
+    <string name="theme_emerald">Σμαράγδι</string>
+    <string name="theme_coral">Τερακότα</string>
+    <string name="theme_indigo">Λουλακί</string>
+    <string name="theme_slate">Γραφίτης</string>
+
+    <!-- Browser / App Controls -->
+    <string name="cd_back">Πίσω</string>
+    <string name="cd_forward">Μπροστά</string>
+    <string name="cd_home">Αρχική σελίδα</string>
+    <string name="cd_refresh">Ανανέωση</string>
+    <string name="cd_stop">Διακοπή φόρτωσης</string>
+    <string name="cd_share">Κοινοποίηση</string>
+    <string name="cd_bookmarks">Αποθηκευμένα</string>
+    <string name="cd_settings">Ρυθμίσεις εφαρμογής</string>
+    <string name="cd_menu">Μενού ενεργειών</string>
+    <string name="cd_add_bookmark">Αποθήκευση σελίδας</string>
+    <string name="cd_delete_bookmark">Διαγραφή αποθηκευμένης σελίδας</string>
+    <string name="cd_secure_lock">Ασφαλής σύνδεση HTTPS</string>
+    <string name="cd_offline_illustration">Εικονογράφηση εκτός σύνδεσης</string>
+    <string name="cd_brand_logo">Λογότυπο RiskPedia</string>
+    <string name="share_chooser_title">Κοινοποίηση από το RiskPedia</string>
+
+    <!-- Offline / Error State -->
+    <string name="offline_title">Αδυναμία σύνδεσης στο RiskPedia</string>
+    <string name="offline_subtitle">Έλεγξε τη σύνδεσή σου στο διαδίκτυο και δοκίμασε ξανά για να φορτώσει το getriskpedia.com.</string>
+    <string name="offline_retry">Δοκιμή ξανά</string>
+    <string name="offline_open_browser">Άνοιγμα στον browser</string>
+
+    <!-- Bookmarks Sheet -->
+    <string name="bookmarks_title">Αποθηκευμένες Σελίδες</string>
+    <string name="bookmarks_subtitle">Κράτησε άρθρα και ενότητες του RiskPedia για άμεση πρόσβαση.</string>
+    <string name="bookmarks_save_current">Αποθήκευση τρέχουσας σελίδας</string>
+    <string name="bookmarks_already_saved">Η σελίδα είναι ήδη αποθηκευμένη</string>
+    <string name="bookmarks_empty_title">Καμία αποθηκευμένη σελίδα</string>
+    <string name="bookmarks_empty_desc">Πάτησε το παραπάνω κουμπί για να αποθηκεύσεις την τρέχουσα σελίδα του RiskPedia.</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Ρυθμίσεις RiskPedia</string>
+    <string name="settings_appearance_section">Εμφάνιση &amp; Θέμα</string>
+    <string name="settings_behavior_section">Πλοήγηση &amp; Προβολή</string>
+    <string name="settings_fullscreen_label">Πλήρης οθόνη (App Mode)</string>
+    <string name="settings_fullscreen_hint">Απόκρυψη της πάνω &amp; κάτω μπάρας με διακριτικό αιωρούμενο μενού</string>
+    <string name="settings_desktop_label">Προβολή υπολογιστή (Desktop)</string>
+    <string name="settings_desktop_hint">Φορτώνει την έκδοση για υπολογιστή του getriskpedia.com</string>
+    <string name="settings_external_links_label">Εξωτερικοί σύνδεσμοι στον browser</string>
+    <string name="settings_external_links_hint">Ανοίγει συνδέσμους εκτός getriskpedia.com στον browser της συσκευής</string>
+    <string name="settings_zoom_label">Ζουμ με τα δάχτυλα (Pinch to Zoom)</string>
+    <string name="settings_zoom_hint">Επιτρέπει τη μεγέθυνση της σελίδας με δύο δάχτυλα</string>
+    <string name="settings_tools_section">Εργαλεία</string>
+    <string name="settings_clear_cache">Εκκαθάριση προσωρινής μνήμης &amp; cookies</string>
+    <string name="settings_cache_cleared">Η προσωρινή μνήμη και τα cookies διαγράφηκαν</string>
+    <string name="settings_open_external">Άνοιγμα του getriskpedia.com στον browser</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "RiskPedia",
+  "description": "Η επίσημη Android εφαρμογή για το getriskpedia.com με γρήγορη πλοήγηση, αποθηκευμένες σελίδες, κοινοποίηση και λειτουργία πλήρους οθόνης.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
